@@ -1,0 +1,207 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f6f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+.container {
+  background: #fff;
+  max-width: 900px;               
+  margin: 60px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+  padding: 50px 60px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 3rem;
+  letter-spacing: 4px;
+  color: #000;
+  font-weight: 700;
+}
+
+header h1 span {
+  color: #007acc;
+}
+
+header .title {
+  color: #444;
+  margin-top: 10px;
+  font-weight: 500;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+header hr {
+  width: 80%;
+  margin: 25px auto;
+  border: 1px solid #007acc;
+}
+
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;  
+}
+
+
+.left-column h2,
+.right-column h2 {
+  color: #007acc;
+  border-bottom: 1.5px solid #007acc;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.left-column section {
+  margin-bottom: 30px;
+}
+
+.contact-list {
+  list-style: none;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-list a {
+  color: #007acc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.contact-list a:hover {
+  color: #005b9e;
+  text-decoration: underline;
+}
+
+.left-column ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+.left-column li {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.left-column p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+
+.right-column h3 {
+  font-size: 1rem;
+  color: #222;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.right-column p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.job {
+  margin-bottom: 25px;
+}
+
+
+.download-btn {
+  display: inline-block;
+  background-color: #007acc;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.download-btn:hover {
+  background-color: #005b9e;
+}
+
+
+@media (max-width: 992px) {
+  .container {
+    padding: 40px;
+    margin: 30px;
+    max-width: 90%;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  header h1 {
+    font-size: 2.4rem;
+  }
+}
+
+/* For phones */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 20px;
+    margin: 20px;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+  }
+
+  header .title {
+    font-size: 0.9rem;
+  }
+
+  .left-column h2,
+  .right-column h2 {
+    font-size: 1rem;
+  }
+
+  .right-column h3,
+  .left-column li,
+  .left-column p {
+    font-size: 0.9rem;
+  }
+}
